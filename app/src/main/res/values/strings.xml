@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Daily Reminder Pro</string>
+    
+    <!-- Categories -->
+    <string name="category_study">Study</string>
+    <string name="category_gym">Gym</string>
+    <string name="category_medicine">Medicine</string>
+    <string name="category_personal">Personal Task</string>
+    <string name="category_others">Others</string>
+    
+    <!-- Repeat Options -->
+    <string name="repeat_once">Once</string>
+    <string name="repeat_daily">Daily</string>
+    <string name="repeat_weekdays">Weekdays</string>
+    <string name="repeat_weekends">Weekends</string>
+    <string name="repeat_weekly">Weekly</string>
+    <string name="repeat_monthly">Monthly</string>
+    <string name="repeat_custom">Custom</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_checklist">Today</string>
+    <string name="nav_analytics">Stats</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Actions -->
+    <string name="action_add">Add Reminder</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_snooze_5">Snooze 5 min</string>
+    <string name="action_snooze_10">Snooze 10 min</string>
+    <string name="action_complete">Mark Complete</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">Daily Reminders</string>
+    <string name="notification_channel_description">Notifications for your daily reminders</string>
+    
+    <!-- Widget -->
+    <string name="widget_name">Reminder Quick Toggle</string>
+    <string name="widget_description">Enable or disable reminders quickly</string>
+    
+    <!-- Branding -->
+    <string name="developer_credit">Developed by Krishna Bantola</string>
+    <string name="developer_url">https://krishnabantola.site/</string>
+    
+    <!-- Empty States -->
+    <string name="empty_reminders">No reminders yet</string>
+    <string name="empty_reminders_hint">Tap + to create your first reminder</string>
+    <string name="empty_history">No history found</string>
+    <string name="empty_checklist">No tasks for today</string>
+    
+    <!-- Settings -->
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_notifications">Enable Notifications</string>
+    <string name="settings_quotes">Motivational Quotes</string>
+    <string name="settings_snooze">Default Snooze Duration</string>
+    <string name="settings_location">Location Reminders</string>
+    <string name="settings_calendar">Google Calendar Sync</string>
+</resources>
